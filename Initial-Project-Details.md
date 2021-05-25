@@ -1,0 +1,39 @@
+# Initial Project Details
+
+This page holds the schedule and details created during the initial planning and development time during the summer independent study.
+
+## Planned Technologies
+
+* API Language: [Rust](https://www.rust-lang.org/)
+* Package & Configuration manager: [Cargo](https://github.com/rust-lang/cargo/)
+* Code coverage: [Tarpaulin](https://github.com/xd009642/tarpaulin)
+* Benchmarking tools: tbd
+* Rest API testing: [Postman](https://www.postman.com/)
+* Deployment: [Docker](https://www.docker.com/)
+* Documentation: [Rust Doc](https://doc.rust-lang.org/rustdoc/index.html)
+* Database: [PostgreSQL](https://www.postgresql.org/)
+* API Framework: [Rocket](https://rocket.rs/)
+
+## Planned Feature Set
+
+* Ability to create an account and login with that account
+* Ability to assign different role types (guest, member, admin)
+* Guests can see public threads
+* Members can see all threads, make threads and comments, and can edit their comments / delete them. They can also delete their threads only if no one but them has commented on it.
+* Admins have the ability to do all CRUD operations (create/read/update/delete) on threads and comments, except edit comments from other users).
+* Members/Admins should be able to add links, texts, and pictures in their comments.
+
+## Planned Weekly Sprints
+
+|Week|Functionality|Actionable Items|
+--- | --- | ---
+|Week 1 (May 16)|ability to sign up / login|support basic login functionality via the API (basic auth)|
+|Week 2 (May 23)|ability to sign up / login with specific roles|support role based login via the API (basic auth)|
+|Week 3 (May 30)|add front end support for logging in & seeing account details|initial build of front end website with login support|
+|Week 4 (June 6)|ability to view and create threads|ability to view and create text threads via the API|
+|Week 5 (June 13)|ability to view and create threads|ability to view and create text threads via the GUI|
+|Week 6 (June 20)|ability to view and create comments|ability to view and create text comments via the API|
+|Week 7 (June 27)|ability to view and create comments|ability to view and create text comments via the GUI|
+|Week 8 (July 4)|add links and photo support in threads & comments|add links and photo support in threads & comments via the API|
+|Week 9 (July 11)|add links and photo support in threads & comments|add links and photo support in threads & comments via the GUI|
+|Week 10 (July 18)|add ability for admins to access CRUD operations for everything|add ability for admins to access CRUD operations for everything via the API & GUI|
