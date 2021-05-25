@@ -52,3 +52,20 @@ This page holds the schedule and details created during the initial planning and
 |Week 8 (July 4)|tbd|
 |Week 9 (July 11)|tbd|
 |Week 10 (July 18)|tbd|
+
+## Completed Work (detailed)
+
+### Week 1
+
+- Met Monday 5/20
+- First independent study meeting. Went over the expectations for the summer, finalized the weekly meeting schedule, and went into more detail about the project.
+- Set up initial Rust "Hello world" project in the grapefruit-api repo.
+- The meeting happened near the end of week 1, so there was not much time to plan for other items.
+
+### Week 2
+
+- Met Monday 5/24 discussing week 1 and the plan for week 2.
+- Created web repo ([here](https://github.com/grapefruit-forum/grapefruit-web)) and started testing different front end technologies. Experimented with the first look and feel of the forum main page.
+- Added initial Rust Rocket starting template to the grapefruit-api repo.
+- Created a GitHub organization for the project, moved the two existing repositories there
+- Updated the wiki format
