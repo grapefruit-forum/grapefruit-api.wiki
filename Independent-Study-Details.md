@@ -69,3 +69,4 @@ This page holds the schedule and details created during the initial planning and
 - Added initial Rust Rocket starting template to the grapefruit-api repo.
 - Created a GitHub organization for the project, moved the two existing repositories there
 - Updated the wiki format
+- Add initial member resource API routes design to [this](API-Design-(v1)) page
