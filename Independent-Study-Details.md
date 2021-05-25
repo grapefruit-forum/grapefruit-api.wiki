@@ -37,3 +37,18 @@ This page holds the schedule and details created during the initial planning and
 |Week 8 (July 4)|add links and photo support in threads & comments|add links and photo support in threads & comments via the API|
 |Week 9 (July 11)|add links and photo support in threads & comments|add links and photo support in threads & comments via the GUI|
 |Week 10 (July 18)|add ability for admins to access CRUD operations for everything|add ability for admins to access CRUD operations for everything via the API & GUI|
+
+## Completed Work
+
+|Week|Items Completed|
+--- | --- | ---
+|Week 1 (May 16)|First independent study meeting, initial details & expectations. Updated the API repository.|
+|Week 2 (May 23)|tbd|
+|Week 3 (May 30)|tbd|
+|Week 4 (June 6)|tbd|
+|Week 5 (June 13)|tbd|
+|Week 6 (June 20)|tbd|
+|Week 7 (June 27)|tbd|
+|Week 8 (July 4)|tbd|
+|Week 9 (July 11)|tbd|
+|Week 10 (July 18)|tbd|
