@@ -41,7 +41,7 @@ This page holds the schedule and details created during the initial planning and
 ## Completed Work
 
 |Week|Items Completed|
---- | --- | ---
+--- | --- |
 |Week 1 (May 16)|First independent study meeting, initial details & expectations. Updated the API repository.|
 |Week 2 (May 23)|tbd|
 |Week 3 (May 30)|tbd|
