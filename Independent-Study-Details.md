@@ -1,4 +1,4 @@
-# Initial Project Details
+# Independent Study Details
 
 This page holds the schedule and details created during the initial planning and development time during the summer independent study.
 
