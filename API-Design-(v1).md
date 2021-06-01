@@ -13,6 +13,14 @@ Below are the proposed API routes by resource for the `/v1` API.
 - POST `/v1/member` -> for creating a member
   - Will require username, email, password (encrypted via HTTPS & with basic auth), and other details in POST body
   - Provided the username is not taken, the email is valid, etc, the member will be created
+
+```
+{
+    "username": "fakeusername",
+    "email": "example@gmail.com"
+}
+```
+
 - PUT `/v1/member` -> for updating member details
   - Similar to the POST above, the PUT body will need certain details in order to update the member
   - Provided the username is not taken, the email is valid, etc, the member will be updated
