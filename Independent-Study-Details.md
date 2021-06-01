@@ -65,7 +65,7 @@ This page holds the schedule and details created during the initial planning and
 ### Week 2
 
 - Met Monday 5/24 discussing week 1 and the plan for week 2.
-- Created web repo ([here](https://github.com/grapefruit-forum/grapefruit-web)) and started testing different front end technologies. Experimented with the first look and feel of the forum main page.
+- Created web repo ([here](https://github.com/grapefruit-forum/grapefruit-web)) and started testing different front end technologies. Experimented with the first look and feel of the forum main page. Need to decide how the final front end will be (and what it will be built with)
 - Added initial Rust Rocket starting template to the grapefruit-api repo.
 - Created a GitHub organization for the project, moved the two existing repositories there
 - Updated the wiki format
