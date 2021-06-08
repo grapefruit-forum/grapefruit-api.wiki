@@ -44,7 +44,7 @@ This page holds the schedule and details created during the initial planning and
 --- | --- |
 |Week 1 (May 16)|First independent study meeting, initial details & expectations. Updated the API repository.|
 |Week 2 (May 23)|Organization setup and other wiki changes, set up initial member resource API design, started writing endpoints|
-|Week 3 (May 30)|tbd|
+|Week 3 (May 30)|coming soon|
 |Week 4 (June 6)|tbd|
 |Week 5 (June 13)|tbd|
 |Week 6 (June 20)|tbd|
@@ -71,3 +71,7 @@ This page holds the schedule and details created during the initial planning and
 - Updated the wiki format
 - Add initial member resource API routes design to [this](API-Design-(v1)) page
 - Started building the "front end" of the api, adding the `/v1/member` routes (GET, POST, etc)
+
+### Week 3
+
+coming soon
