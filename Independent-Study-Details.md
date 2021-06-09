@@ -78,6 +78,6 @@ This page holds the schedule and details created during the initial planning and
 - Added first revision of website code to the `grapefruit-web` repository
 - Set up website code to push live to [grapefruit.coltonhurst.com](https://grapefruit.coltonhurst.com)
 - Set up git push to remote server
-- Set up HTTPS certs on linux with [certbot](https://certbot.eff.org/)
+- Set up HTTPS certs on linux with [certbot](https://certbot.eff.org/) via [Let's Encrypt](https://letsencrypt.org/)
 - Did minor changes to the Grapefruit organization, normalizing the naming convention
 - More research into the Rust API
