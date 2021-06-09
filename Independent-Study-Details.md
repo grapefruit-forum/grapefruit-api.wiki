@@ -44,7 +44,7 @@ This page holds the schedule and details created during the initial planning and
 --- | --- |
 |Week 1 (May 16)|First independent study meeting, initial details & expectations. Updated the API repository.|
 |Week 2 (May 23)|Organization setup and other wiki changes, set up initial member resource API design, started writing endpoints|
-|Week 3 (May 30)|coming soon|
+|Week 3 (May 30)|Website code is pushed and is live!|
 |Week 4 (June 6)|tbd|
 |Week 5 (June 13)|tbd|
 |Week 6 (June 20)|tbd|
@@ -74,4 +74,8 @@ This page holds the schedule and details created during the initial planning and
 
 ### Week 3
 
-coming soon
+- Met Wednesday 6/9 discussing how week 2 went (and into the start of week 3)
+- Added first revision of website code to the `grapefruit-web` repository
+- Set up website code to push live to [grapefruit.coltonhurst.com](https://grapefruit.coltonhurst.com)
+- Did minor changes to the Grapefruit organization, normalizing the naming convention
+- More research into the Rust API
