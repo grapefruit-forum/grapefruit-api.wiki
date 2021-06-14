@@ -45,7 +45,7 @@ This page holds the schedule and details created during the initial planning and
 |Week 1 (May 16)|First independent study meeting, initial details & expectations. Updated the API repository.|
 |Week 2 (May 23)|Organization setup and other wiki changes, set up initial member resource API design, started writing endpoints|
 |Week 3 (May 30)|Writing the website code and publishing it live! (HTTPS certs, etc.)|
-|Week 4 (June 6)|tbd|
+|Week 4 (June 6)|Live `git push live` demo, created posts page, login and signup modals|
 |Week 5 (June 13)|tbd|
 |Week 6 (June 20)|tbd|
 |Week 7 (June 27)|tbd|
@@ -74,10 +74,21 @@ This page holds the schedule and details created during the initial planning and
 
 ### Week 3
 
-- Met Wednesday 6/9 discussing how week 2 went (and into the start of week 3)
+- Met Wednesday 6/9 discussing how the past week went
 - Added first revision of website code to the `grapefruit-web` repository
 - Set up website code to push live to [grapefruit.coltonhurst.com](https://grapefruit.coltonhurst.com)
 - Set up git push to remote server
 - Set up HTTPS certs on linux with [certbot](https://certbot.eff.org/) via [Let's Encrypt](https://letsencrypt.org/)
 - Did minor changes to the Grapefruit organization, normalizing the naming convention
 - More research into the Rust API
+
+### Week 4
+
+- Met Monday 6/14 discussing the week, as well as the `git push live` to the server setup
+- Live demo of `git push live`
+- Turned the homepage into example posts page
+- Added like and comment sections to a post section
+- Added alphabetically colored tags to post section
+- Created login modal
+- Created signup modal
+- Turned the About page into a modal
