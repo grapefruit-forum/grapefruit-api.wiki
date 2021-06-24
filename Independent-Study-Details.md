@@ -46,7 +46,7 @@ This page holds the schedule and details created during the initial planning and
 |Week 2 (May 23)|Organization setup and other wiki changes, set up initial member resource API design, started writing endpoints|
 |Week 3 (May 30)|Writing the website code and publishing it live! (HTTPS certs, etc.)|
 |Week 4 (June 6)|Live `git push live` demo, created posts page, login and signup modals|
-|Week 5 (June 13)|tbd|
+|Week 5 (June 13)|Main focus was front end architecture planning and review during the meeting|
 |Week 6 (June 20)|tbd|
 |Week 7 (June 27)|tbd|
 |Week 8 (July 4)|tbd|
@@ -92,3 +92,12 @@ This page holds the schedule and details created during the initial planning and
 - Created login modal
 - Created signup modal
 - Turned the About page into a modal
+
+### Week 5
+
+- Met Monday 6/21 discussing the week, and reviewing project architecture
+- Designed front end architecture
+- Split JS files into page focused and form focused (index.html with index.js, and api-handler.js for handling the api's, etc)
+- Proposed front end design architecture, was approved
+- Planned following week
+- Talked about Rust 0.5 release and plans
