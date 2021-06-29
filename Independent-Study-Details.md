@@ -47,7 +47,7 @@ This page holds the schedule and details created during the initial planning and
 |Week 3 (May 30)|Writing the website code and publishing it live! (HTTPS certs, etc.)|
 |Week 4 (June 6)|Live `git push live` demo, created posts page, login and signup modals|
 |Week 5 (June 13)|Main focus was front end architecture planning and review during the meeting|
-|Week 6 (June 20)|tbd|
+|Week 6 (June 20)|Rust Rocket 0.5rc01 update, front end account page & architecture|
 |Week 7 (June 27)|tbd|
 |Week 8 (July 4)|tbd|
 |Week 9 (July 11)|tbd|
@@ -101,3 +101,13 @@ This page holds the schedule and details created during the initial planning and
 - Proposed front end design architecture, was approved
 - Planned following week
 - Talked about Rust 0.5 release and plans
+
+### Week 6
+
+- Met Tuesday June 29 discussing the week & assistance with Rust
+- If time, help questions regarding front end `focus()` and dropdown questions after Rust questions
+- Upgraded Rust Rocket framework to `0.5-RC01`
+- Rewrote v1 member endpoints
+- Added start of contract based implementation in Rust
+- Added front end architecture diagram
+- Added front end account page (simulating log in?)
