@@ -48,8 +48,8 @@ This page holds the schedule and details created during the initial planning and
 |Week 4 (June 6)|Live `git push live` demo, created posts page, login and signup modals|
 |Week 5 (June 13)|Main focus was front end architecture planning and review during the meeting|
 |Week 6 (June 20)|Rust Rocket 0.5rc01 update, front end account page & architecture|
-|Week 7 (June 27)|tbd|
-|Week 8 (July 4)|tbd|
+|Week 7 (June 27)|Contract based communication with the Rust API|
+|Week 8 (July 4)|Connecting Rust API and the front end, Options call issues|
 |Week 9 (July 11)|tbd|
 |Week 10 (July 18)|tbd|
 
@@ -111,3 +111,15 @@ This page holds the schedule and details created during the initial planning and
 - Added start of contract based implementation in Rust
 - Added front end architecture diagram
 - Added front end account page (simulating log in?)
+
+### Week 7
+
+- Met Tuesday
+- Complete Rust API overhaul, now properly accepting requests based on contracts defined as structs
+- Discussing Rust and API implementation
+
+### Week 8
+
+- Met Tuesday
+- Showed front end and API running, main goal was connecting them
+- Ran into issues with COORS & Rust Rocket framework Options calls
