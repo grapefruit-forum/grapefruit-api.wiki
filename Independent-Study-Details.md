@@ -50,7 +50,7 @@ This page holds the schedule and details created during the initial planning and
 |Week 6 (June 20)|Rust Rocket 0.5rc01 update, front end account page & architecture|
 |Week 7 (June 27)|Contract based communication with the Rust API|
 |Week 8 (July 4)|Connecting Rust API and the front end, Options call issues|
-|Week 9 (July 11)|tbd|
+|Week 9 (July 11)|Frontend now successfully calls the backend, fixed Rust options and cors issues!!! 🎉|
 |Week 10 (July 18)|tbd|
 
 ## Completed Work (detailed)
@@ -123,3 +123,10 @@ This page holds the schedule and details created during the initial planning and
 - Met Tuesday
 - Showed front end and API running, main goal was connecting them
 - Ran into issues with COORS & Rust Rocket framework Options calls
+
+### Week 9
+
+- Met Friday
+- Showed front end finally communicating with the Rust API!
+- Showed implementation using `rocket_cors` crate, with the fairings implementation
+- Showed fixed cors / options request issues on the server side
