@@ -130,3 +130,4 @@ This page holds the schedule and details created during the initial planning and
 - Showed front end finally communicating with the Rust API!
 - Showed implementation using `rocket_cors` crate, with the fairings implementation
 - Showed fixed cors / options request issues on the server side
+- Calling from JS with new Fetch API
