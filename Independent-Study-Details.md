@@ -176,4 +176,8 @@ This page holds the schedule and details created during the initial planning and
 - The api is built with Rust and uses many powerful and complex features: optionals, async connections, fairings for CORS support, crate integrations, and more.
 - The database scripts have also been added in a new scripts repository here: [https://github.com/grapefruit-forum/grapefruit-db](https://github.com/grapefruit-forum/grapefruit-db)
 
+### Week 13
+
+Met via Zoom to demo the final project.
+
 Overall this project has been a ton of fun. Given more time, there would be more things that would be supported, such as comments on posts, more advanced post controls, a UI that brings more options, and many design choices would be updated to better support a production environment. However, a lot was accomplished in the summer, utilizing a PostgreSQL database, a Rust API, and a UI built in clean HTML / CSS / JS. Vanilla JS was used.
