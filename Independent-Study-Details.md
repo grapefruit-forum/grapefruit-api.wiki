@@ -51,7 +51,10 @@ This page holds the schedule and details created during the initial planning and
 |Week 7 (June 27)|Contract based communication with the Rust API|
 |Week 8 (July 4)|Connecting Rust API and the front end, Options call issues|
 |Week 9 (July 11)|Frontend now successfully calls the backend, fixed Rust options and cors issues!!! 🎉|
-|Week 10 (July 18)|tbd|
+|Week 10 (July 18)|Formalized more API contracts, add support calling the API!|
+|Week 11 (July 25)|Update Rust Auth to utilize auth via body, massive frontend & backend updates|
+|Week 12 (August 1)|Completion of the app, integrating database support, finalizing the API and front end|
+|Week 13 (August 8)|Demo week! Meeting on Monday for final independent study review|
 
 ## Completed Work (detailed)
 
@@ -131,3 +134,46 @@ This page holds the schedule and details created during the initial planning and
 - Showed implementation using `rocket_cors` crate, with the fairings implementation
 - Showed fixed cors / options request issues on the server side
 - Calling from JS with new Fetch API
+
+### Week 10
+
+- Met via Zoom
+- Planning design & architecture and needed routes
+- Formalized more contracts on the Rust API level (the Post and Comment contracts)
+- Added support for the front end calling the Rust backend
+
+### Week 11
+
+- Met via Zoom
+- Massive front end updates
+  - Update member signup
+  - Add functioning account status in navbar
+  - Add member object to local storage
+  - Support login
+  - Update readme and comments in api-handler
+  - Add all routes to api-handler
+  - Fix login and signup funcs in api-handler. Add getPosts func
+  - Add login and signup modal validation
+  - Cleanup login and signup routes
+- Massive backend updates
+  - Add body auth for member signup
+  - Update allowed origin
+  - Allow fake login
+  - Update API to use body auth rather than via headers
+    - Proper way is via the `Authorization` header, but for now doing it via the body as tackling Rust Rocket Request Guards will take a lot of time to implement properly. We recognize this would be changed in the future for a production release.
+
+### Week 12
+
+- Met 2x this week via Zoom
+- This week contains the most work out of any for the entire project. We spent significant time getting async database connections working in Rust to connect Rust and the PostgreSQL database.
+- The entirety of the front-end and back-end has been completed (to the MVP point)
+  - login working via the database
+  - updating an account working, will update through the whole stack to the database
+  - ability to create and get posts
+  - ability to like posts
+  - ability to update your account through the account modification modal
+- At this point, the forum supports showing and creating posts, logging in / signing out and updating your account details, the ability to like posts, full data persistence via the database, etc.
+- The api is built with Rust and uses many powerful and complex features: optionals, async connections, fairings for CORS support, crate integrations, and more.
+- The database scripts have also been added in a new scripts repository here: [https://github.com/grapefruit-forum/grapefruit-db](https://github.com/grapefruit-forum/grapefruit-db)
+
+Overall this project has been a ton of fun. Given more time, there would be more things that would be supported, such as comments on posts, more advanced post controls, a UI that brings more options, and many design choices would be updated to better support a production environment. However, a lot was accomplished in the summer, utilizing a PostgreSQL database, a Rust API, and a UI built in clean HTML / CSS / JS. Vanilla JS was used.
